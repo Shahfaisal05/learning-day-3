@@ -7,3 +7,4 @@ function studentInfo(student) {
     return student.name + " is " + student.age + "years old and lives in " + student.city
 }
 console.log (studentInfo(student));
+
